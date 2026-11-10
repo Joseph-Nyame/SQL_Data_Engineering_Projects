@@ -10,14 +10,14 @@ DROP TABLE IF EXISTS company_dim;
 
 CREATE TABLE company_dim(
     company_id INTEGER PRIMARY KEY,
-    name VARCHAR NOT NULL,
+    name VARCHAR,
 
 );
 
 
 CREATE TABLE skills_dim(
     skill_id INTEGER PRIMARY KEY,
-    skill VARCHAR,
+    skills VARCHAR,
     type VARCHAR
 );
 
@@ -29,7 +29,7 @@ CREATE TABLE job_postings_fact(
     job_title VARCHAR,
     job_location VARCHAR,
     job_via VARCHAR,
-    job_scheduled_type VARCHAR,
+    job_schedule_type VARCHAR,
     job_work_from_home BOOLEAN,
     search_location VARCHAR,
     job_posted_date TIMESTAMP,
