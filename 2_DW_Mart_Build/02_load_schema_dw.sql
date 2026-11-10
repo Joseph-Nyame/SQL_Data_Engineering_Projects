@@ -75,3 +75,29 @@ SELECT skill_id, job_id
 FROM read_csv('https://storage.googleapis.com/sql_de/skills_job_dim.csv',
 AUTO_DETECT =TRUE
 );
+
+
+SELECT 'Company Dim' AS table_name, COUNT(*) AS record_count from company_dim
+UNION ALL
+SELECT 'Skills Dim', COUNT(*)  from skills_dim
+UNION ALL
+SELECT 'Job Postings Fact', COUNT(*)  from job_postings_fact
+UNION ALL
+SELECT 'Skills Job Dim', COUNT(*)  from skills_job_dim;
+
+
+SELECT '=== sample data from company_dim table ===' AS info;
+SELECT * FROM company_dim 
+LIMIT 5;
+
+SELECT '=== sample data from skills_dim table ===' AS info;
+SELECT * FROM skills_dim
+LIMIT 5;    
+
+SELECT '=== sample data from job_postings_fact table ===' AS info;
+SELECT * FROM job_postings_fact
+LIMIT 5;
+
+SELECT '=== sample data from skills_job_dim table ===' AS info;
+SELECT * FROM skills_job_dim
+LIMIT 5;
