@@ -9,3 +9,8 @@
 
 -- step 3: create flat mart schema table.
 .read 03_create_flat_mart.sql
+
+
+-- step 4: mart - create skills demand mart
+
+.read 04_create_skills_mart.sql
