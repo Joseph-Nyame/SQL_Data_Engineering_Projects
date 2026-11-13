@@ -14,3 +14,10 @@
 -- step 4: mart - create skills demand mart
 
 .read 04_create_skills_mart.sql
+
+-- step 5: create priority mart schema table.
+.read 05_create_priority_mart.sql
+
+
+-- step 6: update priority mart
+.read 06_update_priority_mart.sql
