@@ -14,8 +14,8 @@ The following projects are a collection of SQL projects that I have worked on to
 
 SQL driven analysis of data engineer job market trends using advanced querying techniques
 
-### [2. ETL](/2_DW_Mart/_Build)- ETL Pipeline Project
+### [2. ETL](/2_DW_Mart_Build)- ETL Pipeline Project
 
-![Project 1 Overview](/img/Pipline.png)
+![Project 1 Overview](/img/Pipeline.png)
 
 A production ETL pipeline for processing CSVs from google cloud storage
